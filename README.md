@@ -264,14 +264,14 @@ CurrentWindow = MainWindow;
 
 <img src="/Assets/micaBD.png" >
 
-<p>To implement the **Mica Backdrop** of your Window, you can see the <a href="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/Winui-Uno-project/WinuiUno/WinuiUno/ReadMe.md">WinuiUno Documentation</a> </p>
+<p>To implement the **Mica Backdrop** of your Window, you can see the <a href="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/Winui-Uno-project/WinuiUno/WinuiUno/micaBackdrop.md">WinuiUno Documentation</a> </p>
 
 
 ## Extended Titlebar
 
 <img src="/Assets/ExTitleWindow.png" >
 
-<p>To implement an **Extended Titlebar** to implement custom controls like textboxes, textblocks, while providing dragable window, you can see the <a href="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/Winui-Uno-project/WinuiUno/WinuiUno/ReadMe.md">WinuiUno Documentation</a> </p>
+<p>To implement an **Extended Titlebar** to implement custom controls like textboxes, textblocks, while providing dragable window, you can see the <a href="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/Winui-Uno-project/WinuiUno/WinuiUno/ExTitlebar.md">WinuiUno Documentation</a> </p>
 
 
 ## Integrated NavigationView
