@@ -23,7 +23,7 @@
 
 # Introduction
 
-<p> This repository will help programmers set up the your <b>Uno Platform</b> project to create Windows 11 apps using the Fluent Design </p>
+<p> This repository will help programmers to set up their own <b>Uno Platform</b> project to create Windows 11 apps using the Fluent Design </p>
 
 
 ## What is WinUI3
