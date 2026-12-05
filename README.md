@@ -278,4 +278,4 @@ CurrentWindow = MainWindow;
 
 <img src="/Assets/NavWindow.png" >
 
-<p>To implement an **integrated NavigationView** of your Window, you can see the <a href="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/Winui-Uno-project/WinuiUno/WinuiUno/ReadMe.md">WinuiUno Documentation</a> </p>
+<p>To implement an **integrated NavigationView** of your Window, you can see the <a href="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/DevManUno/DevManUno/Nav.md">WinuiUno Documentation</a> </p>

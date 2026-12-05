@@ -1,6 +1,6 @@
 # Mica Backdrop Window
 
-<img src="Assets/micaBD.png" />
+<img src="https://github.com/Ajjan90/Uno-WinUI3-Setup/blob/main/Assets/micaBD.png" />
 
 To implement the mica backdrop for your window application, you will need to modify the `App.xaml` on `line 10` and  `line 88`
 
