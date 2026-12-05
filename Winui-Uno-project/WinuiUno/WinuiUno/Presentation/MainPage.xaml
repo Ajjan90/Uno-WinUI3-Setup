@@ -13,6 +13,13 @@
             <RowDefinition Height="*" />
         </Grid.RowDefinitions>
 
+        <!--This is a test for the new menu bar control.
+            It is not yet fully implemented, but it is a good start.
+            The menu bar is a new control that is part of the Windows UI Library (WinUI)
+            and is designed to replace the old Menu control.
+            The menu bar is a more modern and flexible control that can be used in a variety of scenarios.
+            It is also designed to work well with touch and pen input, making it a great choice for modern applications.
+        -->
         <Border x:Name="AppTitleBar"
                 Grid.Row="0"
                 Background="Transparent">
@@ -23,9 +30,14 @@
                     <ColumnDefinition Width="Auto" />
                 </Grid.ColumnDefinitions>
 
+                <!--This will where the app title bar will be.
+                    You can customize this area to include your app's logo, title, and any other relevant information.
+                -->
                 <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
                     <Image Source="/Assets/Icons/icon.svg" Width="20" Height="20" Stretch="Uniform" ToolTipService.ToolTip="WinuiUno" />
-                    <TextBlock Text="WinuiUno" VerticalAlignment="Center"/>
+                    <!--When using an image, ensure to navigate to the properties window to set
+                        "Copy to Output Directory" to "Copy always" or "Copy if newer"-->
+                    <TextBlock Text="WinuiUno" VerticalAlignment="Center"/> <!--The title of the app-->
 
                     <MenuBar>
                         <MenuBarItem Title="File">

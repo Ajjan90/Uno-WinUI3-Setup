@@ -6,22 +6,24 @@ public sealed partial class MainPage : Page
     {
         this.InitializeComponent();
 
+        // The AppTitleBar is a custom title bar that is defined in the MainPage.xaml file.
 #if WINDOWS
         this.Loaded += (_, _) =>
-        {
-            var appWindow = App.CurrentWindow?.AppWindow;
-            if (appWindow is null || AppTitleBar is null)
             {
-                return;
-            }
+                var appWindow = App.CurrentWindow?.AppWindow;
+                if (appWindow is null || AppTitleBar is null)
+                {
+                    return;
+                }
 
-            var dragRect = new Windows.Graphics.RectInt32(
-                0, 0,
-                (int)AppTitleBar.ActualWidth, (int)AppTitleBar.ActualHeight);
+                // Set the AppTitleBar as the drag region for the window.
+                var dragRect = new Windows.Graphics.RectInt32(
+                    0, 0,
+                    (int)AppTitleBar.ActualWidth, (int)AppTitleBar.ActualHeight);
 
-            appWindow.TitleBar.SetDragRectangles(new[] { dragRect });
-        };
-#endif
+                appWindow.TitleBar.SetDragRectangles(new[] { dragRect });
+            };
+    #endif
     }
 
 }

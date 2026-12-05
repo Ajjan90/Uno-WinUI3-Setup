@@ -8,30 +8,28 @@
       Background="Transparent">
 
     <Grid utu:SafeArea.Insets="VisibleBounds">
-        <Border x:Name="AppTitleBar" Background="Transparent">
-            <NavigationView x:Name="NavViewMenu" IsPaneOpen="True"
+        <NavigationView x:Name="NavViewMenu" IsPaneOpen="True"
                 IsSettingsVisible="True" IsBackButtonVisible="Visible" SelectionChanged="NavViewMenu_SelectionChanged" >
 
-                <NavigationView.MenuItems>
-                    <NavigationViewItem Content="Home" Icon="Home" />
-                    <NavigationViewItem Content="Video" Icon="Video" />
-                    <NavigationViewItem Content="Audio" Icon="Audio" />
-                    <NavigationViewItemSeparator/>
-                    <NavigationViewItem Content="Mail" Icon="Mail" >
-                        <NavigationViewItem.MenuItems>
-                            <NavigationViewItem Content="Mail Read" Icon="Read" />
-                            <NavigationViewItem Content="Mail Sent" Icon="Send" />
-                        </NavigationViewItem.MenuItems>
-                    </NavigationViewItem>
-                </NavigationView.MenuItems>
+            <NavigationView.MenuItems>
+                <NavigationViewItem Content="Home" Icon="Home" />
+                <NavigationViewItem Content="Video" Icon="Video" />
+                <NavigationViewItem Content="Audio" Icon="Audio" />
+                <NavigationViewItemSeparator/>
+                <NavigationViewItem Content="Mail" Icon="Mail" >
+                    <NavigationViewItem.MenuItems>
+                        <NavigationViewItem Content="Mail Read" Icon="Read" />
+                        <NavigationViewItem Content="Mail Sent" Icon="Send" />
+                    </NavigationViewItem.MenuItems>
+                </NavigationViewItem>
+            </NavigationView.MenuItems>
 
-                <NavigationView.FooterMenuItems>
-                    <NavigationViewItem Content="This Device" Icon="Comment" />
-                    <NavigationViewItem Content="Updates" Icon="Refresh" />
-                </NavigationView.FooterMenuItems>
+            <NavigationView.FooterMenuItems>
+                <NavigationViewItem Content="This Device" Icon="Comment" />
+                <NavigationViewItem Content="Updates" Icon="Refresh" />
+            </NavigationView.FooterMenuItems>
 
-                <Frame x:Name="ContentFrame" />
-            </NavigationView>
-        </Border>
+            <Frame x:Name="ContentFrame" />
+        </NavigationView>
     </Grid>
 </Page>

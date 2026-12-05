@@ -6,23 +6,6 @@ public sealed partial class MainPage : Page
     {
         this.InitializeComponent();
 
-#if WINDOWS
-        this.Loaded += (_, _) =>
-        {
-            var appWindow = App.CurrentWindow?.AppWindow;
-            if (appWindow is null || AppTitleBar is null)
-            {
-                return;
-            }
-
-            var dragRect = new Windows.Graphics.RectInt32(
-                0, 0, // Set the position of the Titlebar
-                (int)AppTitleBar.ActualWidth, 48); // Set the size of the Titlebar
-
-            appWindow.TitleBar.SetDragRectangles(new[] { dragRect }); // Apply the dragable function into the titlebar
-        };
-#endif
-
         NavViewMenu.SelectedItem = NavViewMenu.MenuItems[0];
     }
 
