@@ -1,5 +1,3 @@
-# Work In Progress.....
-
 # Content Table
 1. [Introduction](#introduction)
 2. [What is WinUI3](#what-is-winui3)
@@ -17,6 +15,10 @@
     10. [Useful Resources](#10-useful-resources)
     11. [Summary](#summary)
 5. [Setting up the Windows application](#setting-up-the-windows-application)
+6. [Window design](#Window-design)
+   1. [Mica backdrop](#Mica-backdrop)
+   2. [Extended Titlebar](#Extended-Titlebar)
+   3. [Integrated NavigationView](#Integrated-NavigationView)
 
 
 # Introduction
